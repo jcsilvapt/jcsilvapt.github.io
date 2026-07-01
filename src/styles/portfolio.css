@@ -1,0 +1,270 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: #1f1f1f;
+  color: white;
+}
+
+a {
+  text-decoration: none;
+  color: white;
+}
+
+#welcome {
+  width: 100%;
+  height: 100vh;
+}
+
+#welcome h1,
+.quote {
+  text-align: center;
+}
+
+.quote {
+  margin: 0;
+  transition: opacity 1s ease;
+}
+
+.quote-visible {
+  opacity: 1;
+}
+
+.quote-hidden {
+  opacity: 0;
+}
+
+#about {
+  width: 100%;
+  min-height: 100vh;
+  background-color: dimgray;
+}
+
+#skills {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #395ca3;
+}
+
+#experience,
+#education,
+#projects {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.showUpBlue {
+  background-color: blue;
+}
+
+.div-img-bg {
+  padding-bottom: 30px;
+  border: 20px solid #b8a07e;
+}
+
+.div-img-bg .about-img {
+  width: 100%;
+  box-shadow: 0 0 85px 0 rgba(0, 0, 0, 0.14);
+  margin-top: -60px;
+  margin-left: 40px;
+  height: 400px;
+  object-fit: cover;
+}
+
+.seperator {
+  max-width: 100%;
+}
+
+.arrow {
+  border: solid white;
+  border-width: 0 1px 1px 0;
+  display: inline-block;
+  padding: 15px;
+}
+
+.rotateDown {
+  transform: rotate(45deg);
+}
+
+.rotateUp {
+  transform: rotate(-135deg);
+}
+
+.buttonNextSection {
+  width: 100px;
+  height: auto;
+  text-align: center;
+}
+
+.buttonNextSection a {
+  color: white;
+  text-decoration: none;
+  transition: opacity 0.3s;
+  width: 200px;
+  height: 200px;
+}
+
+.buttonNextSection a:hover {
+  opacity: 0.5;
+}
+
+.widget-sep {
+  background-color: #ccc;
+  width: 180px;
+  height: 1px;
+  margin: 15px auto 21px;
+}
+
+.widget-sep span {
+  background-color: #395ca3;
+  width: 30px;
+  height: 4px;
+  margin: 0 auto;
+  display: block;
+  position: relative;
+  bottom: 2px;
+}
+
+.exp-seperator {
+  background-color: #979797;
+  width: 100%;
+  height: 2px;
+  margin-top: 15px;
+}
+
+.post-thumbnail {
+  margin: 0 0 15px;
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+  text-align: center;
+  color: grey;
+}
+
+.iconSize {
+  font-size: 3rem;
+}
+
+.iColor {
+  color: #395ca3;
+}
+
+.Content-Box {
+  width: 100%;
+  min-height: 280px;
+  background-color: #f9f9f9;
+  border: 1px solid #e9e9e9;
+  border-top: 3px solid #e9e9e9;
+  border-radius: 15px;
+  margin-top: 20px;
+  padding: 25px 1px 0;
+  margin-bottom: 15px;
+  color: black;
+}
+
+.skill-description {
+  text-align: center;
+}
+
+.content {
+  margin-top: 15px;
+  height: 0;
+  overflow: hidden;
+  transition: all 0.5s ease-in;
+  opacity: 0;
+}
+
+.content.expand {
+  height: auto;
+  min-height: 100px;
+  overflow: visible;
+  opacity: 1;
+}
+
+.expandable-entry {
+  cursor: pointer;
+}
+
+.projects-grid {
+  width: 100%;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.projects-grid .name {
+  font-size: 18px;
+  color: white;
+}
+
+.projects-grid .description {
+  font-size: 15px;
+  color: #c8c8c8;
+}
+
+.projects-grid .description a {
+  text-decoration: underline;
+}
+
+.projects-grid .description a:hover {
+  color: white;
+  transition: 0.5s;
+}
+
+.portfolio-footer {
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  background-color: #141414;
+  z-index: 100;
+  padding: 8px 0;
+}
+
+.portfolio-footer .social {
+  text-align: center;
+}
+
+.portfolio-footer .social > a {
+  font-size: 24px;
+  width: 40px;
+  height: 40px;
+  line-height: 40px;
+  display: inline-block;
+  text-align: center;
+  margin: 0 8px;
+  color: inherit;
+  opacity: 0.75;
+}
+
+.portfolio-footer .social > a:hover {
+  opacity: 1;
+}
+
+.portfolio-footer .zaask-link img {
+  vertical-align: middle;
+  margin-bottom: 4px;
+}
+
+@media only screen and (max-width: 992px) {
+  .div-img-bg .about-img {
+    margin-left: 0;
+    margin-top: 0;
+    height: auto;
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  #skills .col {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+
+  .projects-grid .col-sm-5 {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+}
